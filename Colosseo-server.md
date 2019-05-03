@@ -33,3 +33,7 @@ You can use this terminal as you would in a regular ssh session, e.g. to copy fi
 ## Support
 
 Use slack channel `colosseo-server` or just walk up to my desk in the corner near the TV
+
+## Instructions to set up your own jupyterhub server
+
+If you'd like to do so, just check instructions at https://the-littlest-jupyterhub.readthedocs.io/en/latest/
