@@ -34,6 +34,6 @@ You can use this terminal as you would in a regular ssh session, e.g. to copy fi
 
 Use slack channel `colosseo-server` or just walk up to my desk in the corner near the TV
 
-## Instructions to set up your own jupyterhub server
+## How this server was set up
 
-If you'd like to do so, just check instructions at https://the-littlest-jupyterhub.readthedocs.io/en/latest/
+If you'd like to set up your own jupyterhub server like this one, just check instructions at https://the-littlest-jupyterhub.readthedocs.io/en/latest/
