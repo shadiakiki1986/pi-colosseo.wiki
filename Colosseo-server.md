@@ -2,7 +2,7 @@ The Colosseo server is a [jupyterhub](https://github.com/jupyterhub/jupyterhub) 
 
 URL: http://99.81.53.236/ (TODO will later change this to https://colosseo.pischool.com)
 
-Admin: Shadi Akiki
+Admin: Shadi (main), Joosep, Leander
 
 ## First login
 
@@ -23,3 +23,7 @@ Enter `!pip install --user pandas` in a new cell and run it. After successful in
 The same installation could have been run from a terminal by clicking `New / Terminal` from the home window.
 
 You can use this terminal as you would in a regular ssh session, e.g. to copy files from aws s3 or google drive, etc.
+
+## Support
+
+Use slack channel `colosseo-server` or just walk up to my desk in the corner near the TV
