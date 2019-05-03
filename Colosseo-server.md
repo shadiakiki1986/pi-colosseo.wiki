@@ -24,6 +24,12 @@ The same installation could have been run from a terminal by clicking `New / Ter
 
 You can use this terminal as you would in a regular ssh session, e.g. to copy files from aws s3 or google drive, etc.
 
+## Server specs
+
+- t2.2xlarge (TODO upgrade to c5.9xlarge)
+- 300 GB disk (magnetic)
+
+
 ## Support
 
 Use slack channel `colosseo-server` or just walk up to my desk in the corner near the TV
