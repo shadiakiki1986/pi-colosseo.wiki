@@ -1,3 +1,5 @@
+(sync with [this gist](https://gist.github.com/shadiakiki1986/981d8f65e9fdc11f63fb84f0555fba07) that was already shared with Enel)
+
 # General
 
 These are steps to restore an elasticsearch snapshot from one machine to another
