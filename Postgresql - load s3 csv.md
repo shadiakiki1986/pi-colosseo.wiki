@@ -60,3 +60,19 @@ Create index
 ```
 CREATE INDEX ON resource_usage8 USING btree (mtr_resourceid, mtr_metrictype, mtr_timestamp);
 ```
+
+got error
+```
+ERROR:  could not extend file "base/16384/16543.61": wrote only 4096 of 8192 bytes at block 7998166
+HINT:  Check free disk space.
+```
+
+simple queries just hang
+```
+enel_cloudwatch=# select count(*) from resource_usage8;
+```
+
+Change some types
+```
+enel_cloudwatch=# alter table resource_usage8 alter column mtr_resourceid type varchar(30);
+```
