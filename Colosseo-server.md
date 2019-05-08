@@ -10,6 +10,8 @@ All Pi School 2019 q2 users can log into it with their *lowercased* github usern
 
 When logging in the first time, enter a [new random password](https://duckduckgo.com/?q=random+password&t=canonical&ia=answer) in the password box and save it for further usage.
 
+To change your password at any time, click [here](http://99.81.53.236/hub/auth/change-password) ([ref](https://github.com/jupyterhub/firstuseauthenticator#how-can-i-change-my-password))
+
 ## Running your first notebook and installing dependencies
 
 Click on New / Python3 for a new notebook. If you need a different jupyter runtime, e.g. R, let the sysadmin know.
